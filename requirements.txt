@@ -1,0 +1,6 @@
+streamlit
+cryptography
+pycryptodome
+python-magic
+pandas
+plotly
